@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1833-maximum-ice-cream-bars](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/1833-maximum-ice-cream-bars) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/1913-maximum-product-difference-between-two-pairs) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3875-construct-uniform-parity-array-i](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/3875-construct-uniform-parity-array-i) |
 ## Dynamic Programming
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0451-sort-characters-by-frequency) |
 | [1338-reduce-array-size-to-the-half](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/1338-reduce-array-size-to-the-half) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0451-sort-characters-by-frequency) |
 | [0474-ones-and-zeroes](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0474-ones-and-zeroes) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/3884-first-matching-character-from-both-ends) |
 ## Prefix Sum
@@ -209,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0451-sort-characters-by-frequency) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Brainteaser
 |  |
 | ------- |
