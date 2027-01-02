@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0189-rotate-array](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0215-kth-largest-element-in-an-array) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0268-missing-number) |
 | [0836-rectangle-overlap](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0877-stone-game) |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/satyam6231631-hue/LeetCodeqns/tree/master/0345-reverse-vowels-of-a-string) |
